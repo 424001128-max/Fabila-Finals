@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BarangayConnect - Community Resource Hub</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background:#f8f9fa;
+    font-family:Arial, sans-serif;
+}
+
+.hero{
+    background:#0d6efd;
+    color:white;
+    padding:60px;
+    text-align:center;
+}
+
+.card{
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.section-title{
+    margin-top:60px;
+    margin-bottom:30px;
+    text-align:center;
+}
+
+footer{
+    background:#212529;
+    color:white;
+    padding:20px;
+    margin-top:50px;
+    text-align:center;
+}
+
+.carousel img{
+    height:450px;
+    object-fit:cover;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+<div class="container">
+
+<a class="navbar-brand" href="#">BarangayConnect</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#announcements">Announcements</a></li>
+<li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="#request">Request</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+<h1>BarangayConnect</h1>
+<p>Digital Community Resource Hub</p>
+<p>NTC_PC9 Final Project</p>
+<p>John Patrick Fabila</p>
+
+</section>
+
+<!-- CAROUSEL WITH YOUR UPLOADED IMAGES -->
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+
+<div class="carousel-inner">
+
+<!-- IMAGE 1 -->
+<div class="carousel-item active">
+<img src="/mnt/data/ecad75d0-3e9d-43d2-b9a3-07c47230002a.png" class="d-block w-100">
+</div>
+
+<!-- IMAGE 2 -->
+<div class="carousel-item">
+<img src="/mnt/data/860c3999-0368-4a72-a4b4-675d88401e9e.png" class="d-block w-100">
+</div>
+
+<!-- IMAGE 3 -->
+<div class="carousel-item">
+<img src="/mnt/data/2b6e1e1a-b6d5-44bd-aa22-a48369dd2e63.png" class="d-block w-100">
+</div>
+
+</div>
+
+<button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+
+<!-- ABOUT -->
+<div class="container" id="about">
+
+<h2 class="section-title">About Barangay</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+<div class="card">
+<div class="card-body">
+<h3>Mission</h3>
+<p>To provide efficient and accessible public service to the community.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card">
+<div class="card-body">
+<h3>Vision</h3>
+<p>A progressive, peaceful, and digitally connected barangay.</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ANNOUNCEMENTS -->
+<div class="container" id="announcements">
+
+<h2 class="section-title">Announcements</h2>
+
+<p class="text-center">
+Total Announcements: <span id="announcementCount"></span>
+</p>
+
+<div class="row">
+
+<div class="col-md-4">
+<div class="card announcement">
+<div class="card-body">
+<h5>Clean-Up Drive</h5>
+<p>June 2026</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card announcement">
+<div class="card-body">
+<h5>Feeding Program</h5>
+<p>June 2026</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card announcement">
+<div class="card-body">
+<h5>Health Check Program</h5>
+<p>July 2026</p>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- SERVICES -->
+<div class="container" id="services">
+
+<h2 class="section-title">Services</h2>
+
+<table class="table table-bordered table-striped">
+
+<thead class="table-primary">
+<tr>
+<th>Service</th>
+<th>Fee</th>
+<th>Processing Time</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Barangay Clearance</td>
+<td>₱50</td>
+<td>1 Day</td>
+</tr>
+
+<tr>
+<td>Residency Certificate</td>
+<td>₱30</td>
+<td>1 Day</td>
+</tr>
+
+<tr>
+<td>Business Permit Endorsement</td>
+<td>₱100</td>
+<td>2 Days</td>
+</tr>
+</tbody>
+
+</table>
+
+</div>
+
+<!-- REQUEST -->
+<div class="container" id="request">
+
+<h2 class="section-title">Request Service</h2>
+
+<form id="requestForm">
+
+<div class="mb-3">
+<input id="fullname" class="form-control" placeholder="Full Name">
+</div>
+
+<div class="mb-3">
+<input id="contact" class="form-control" placeholder="Contact Number">
+</div>
+
+<div class="mb-3">
+<select id="service" class="form-select" onchange="calculateFee()">
+<option value="">Select Service</option>
+<option value="50">Clearance</option>
+<option value="30">Residency</option>
+<option value="100">Business Permit</option>
+</select>
+</div>
+
+<h4 id="fee">Total Fee: ₱0</h4>
+
+<button class="btn btn-success" type="submit">Submit</button>
+
+</form>
+
+<div id="message" class="mt-3"></div>
+
+</div>
+
+<!-- CONTACT -->
+<div class="container" id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="card">
+<div class="card-body">
+<p>Email: barangay@email.com</p>
+<p>Phone: 09123456789</p>
+</div>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+John Patrick Fabila | NTC PC9 Final Project
+</footer>
+
+<!-- SCRIPT -->
+<script>
+
+let announcements = document.querySelectorAll(".announcement");
+document.getElementById("announcementCount").innerText = announcements.length;
+
+function calculateFee(){
+let fee = document.getElementById("service").value;
+document.getElementById("fee").innerText = "Total Fee: ₱" + fee;
+}
+
+document.getElementById("requestForm").addEventListener("submit", function(e){
+e.preventDefault();
+
+let name = document.getElementById("fullname").value;
+let contact = document.getElementById("contact").value;
+let service = document.getElementById("service").value;
+
+if(name === ""){
+alert("Enter name");
+return;
+}
+
+if(contact.length !== 11){
+alert("Invalid contact number");
+return;
+}
+
+if(service === ""){
+alert("Select service");
+return;
+}
+
+document.getElementById("message").innerHTML =
+"<div class='alert alert-success'>Request Submitted Successfully!</div>";
+
+});
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
